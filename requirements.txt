@@ -1,0 +1,5 @@
+fastapi
+uvicorn[standard]
+gunicorn
+python-dotenv
+websocket-client   # optional: untuk script test producer (mengirim binary)
